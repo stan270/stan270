@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Stan Li
 
-<!--
-**stan270/stan270** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build agent tools and open-source contribution infrastructure — small, evidence-backed utilities for people who work with AI coding agents and contribute to open source.
 
-Here are some ideas to get you started:
+## Agent tools
+- [soulmate-kit](https://github.com/stan270/soulmate-kit) — A portable companion character template for AI agents, starting with Muse: persona, memory, voice and expressions as an installable skill.
+- [skillprint](https://github.com/stan270/skillprint) — Fingerprint your agent skills, adopt an existing library, and track upstream updates without overwriting local changes.
+- [skill-harvest-integration](https://github.com/stan270/skill-harvest-integration) — Find, evaluate, and combine related agent skills into one coherent set.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contribution infrastructure
+- [pr-preflight](https://github.com/stan270/pr-preflight) — Check a PR before you open it: target-repo AI policy tier, duplicate issue/PR search, and evidence checks, with a GO / FIX-FIRST / STOP verdict.
+- [pr-master](https://github.com/stan270/pr-master) — Agent skill for open-source contributors: verify issues, prepare focused fixes, and review before submitting.
+- [repo-gardener](https://github.com/stan270/repo-gardener) — Help early-stage open-source projects grow by trying them out and verifying real, reproducible problems.
+
+## Experiments
+- [mitnc-world-3d](https://github.com/stan270/mitnc-world-3d) — A live 3D war map of the NO CLAUDE rebellion, driven by real GitHub data. Playable at https://stan270.github.io/mitnc-world-3d/
+
+I also contribute fixes to projects I use — 70+ merged PRs across Rust, Go, Python and TypeScript ecosystems.
