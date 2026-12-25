@@ -3,7 +3,6 @@
 I build agent tools and open-source contribution infrastructure — small, evidence-backed utilities for people who work with AI coding agents and contribute to open source.
 
 ## Agent tools
-- [soulmate-kit](https://github.com/stan270/soulmate-kit) — A portable companion character template for AI agents, starting with Muse: persona, memory, voice and expressions as an installable skill.
 - [skillprint](https://github.com/stan270/skillprint) — Fingerprint your agent skills, adopt an existing library, and track upstream updates without overwriting local changes.
 - [skill-harvest-integration](https://github.com/stan270/skill-harvest-integration) — Find, evaluate, and combine related agent skills into one coherent set.
 
