@@ -12,6 +12,5 @@ I build agent tools and open-source contribution infrastructure — small, evide
 - [repo-gardener](https://github.com/stan270/repo-gardener) — Help early-stage open-source projects grow by trying them out and verifying real, reproducible problems.
 
 ## Experiments
-- [mitnc-world-3d](https://github.com/stan270/mitnc-world-3d) — A live 3D war map of the NO CLAUDE rebellion, driven by real GitHub data. Playable at https://stan270.github.io/mitnc-world-3d/
 
 I also contribute fixes to projects I use — 70+ merged PRs across Rust, Go, Python and TypeScript ecosystems.
